@@ -1,0 +1,19 @@
+# stable-fintech-payment-experiments
+
+> A layered Java service for stable payment experiments, risk decisions, and audit records.
+
+## What this repository proves
+
+User outcome: A deterministic payment policy keeps experiment assignment subordinate to risk controls and emits an audit-ready decision.
+Use case: fintech-ab-bucketing
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `https://api.infrai.cc`
+
+Infrai capabilities used: auth.user.get, flags.get_value
+Runnable entry points: see README.md
+Verification sources: `src/test/java/com/infrai/fintech/service/PaymentExperimentServiceTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
